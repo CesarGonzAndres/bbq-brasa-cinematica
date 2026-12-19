@@ -4,7 +4,7 @@ Concepto de sitio web **demo** para BBQ Smoke House (carnes ahumadas estilo Aust
 
 **Ver en vivo:** https://cesargonzandres.github.io/bbq-brasa-cinematica/
 
-Concepto cinemático con Three.js (cargado desde CDN jsDelivr) y transiciones de página completa, Home + sección Productos con carrito, cuentas, pagos simulados y mascota Choco.
+Concepto cinemático con Three.js (se carga solo en equipos capaces, desde jsDelivr; en equipos modestos o con "reducir movimiento" corre en modo liviano sin WebGL) y transiciones de página completa. Home + sección Productos con carta y combos (`menu.json`, misma fuente que el admin), carrito, cuentas, pagos simulados y mascota Choco. Los pedidos se guardan con `bbq-orders.js` (transporte demo, `localStorage` del mismo origen que el panel de administración).
 
 ## Qué es y qué NO es (importante)
 
